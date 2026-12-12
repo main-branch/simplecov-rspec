@@ -4,6 +4,14 @@ Changes for each release are listed in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/) for its releases.
 
+## [1.1.1](https://github.com/main-branch/simplecov-rspec/compare/v1.1.0...v1.1.1) (2026-12-12)
+
+
+### Other Changes
+
+* Add .gitattributes to check out files with LF line endings ([dbbf125](https://github.com/main-branch/simplecov-rspec/commit/dbbf1257058a7c07fe141b3c47975b1a82cf7a6e))
+* Require main_branch_shared_rubocop_config 0.1.4 or later ([0a22e38](https://github.com/main-branch/simplecov-rspec/commit/0a22e387f966058b0a0f48b56244e15497e1a63e))
+
 ## [1.1.0](https://github.com/main-branch/simplecov-rspec/compare/v1.0.0...v1.1.0) (2026-08-06)
 
 
